@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Respuesta 2+2</title>
+    <style>
+        /* Fondo blanco y centrado */
+        body {
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 { font-size: 80px; margin-bottom: 20px; }
+
+        /* Botón rojo */
+        #btnRespuesta {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 24px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        #btnRespuesta:hover {
+            background-color: darkred;
+        }
+
+        /* Contenedor del resultado oculto */
+        #resultado {
+            display: none;
+            text-align: center;
+        }
+
+        #numeroTres {
+            font-size: 100px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo para el GIF */
+        img {
+            max-width: 500px;
+            width: 90%;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>2+2</h1>
+    
+    <button id="btnRespuesta" onclick="mostrar()">respuesta</button>
+
+    <div id="resultado">
+        <div id="numeroTres">3</div>
+        <img src="https://media.giphy.com/media/xSANJuoavQqCn3O4xG/giphy.gif" alt="Einstein y Tesla pensando">
+    </div>
+
+    <script>
+        function mostrar() {
+            // Muestra el número 3 y el GIF
+            document.getElementById('resultado').style.display = 'block';
+            // Oculta el botón
+            document.getElementById('btnRespuesta').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
